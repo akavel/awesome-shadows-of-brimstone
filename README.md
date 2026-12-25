@@ -194,6 +194,7 @@ To be included, the lists should generally not include videos unrelated to SoB.
     - [Shadows Of Brimstone The Animated Series](https://www.youtube.com/playlist?list=PLy51jeVrro9PXOT2_BH7Ysasot8dT-uPE)
   - slickerdrips on Youtube: [Shadows of Brimstone](https://www.youtube.com/playlist?list=PL8J_Z1CANAQuBTxT4tZxuHA3PhSdCeNuU) - Actual Plays
   - sologamersclub on Youtube: [Shadows of Brimstone](https://www.youtube.com/playlist?list=PLLN9Pm8MWdPteksEQ3vj5KDe3_Vxr7nnT) - Actual Plays
+  - spielebaron on Youtube: [ALLES Shadows of Brimstone](https://www.youtube.com/playlist?list=PLZhmH4JtXJ2B4Ft7xIor8PzWvWALxVgFg) - overview, learning, and Actual Plays - in German (?), with Auto-Dubbing enabled
   - TheDungeonDive on Youtube: [Shadows of Brimstone](https://www.youtube.com/playlist?list=PLKewgRd8Eir9YKPPCrOy9KzRJ270BlMj2) - a comprehensive & subjective buyer's guide and reviews
   - TheMarylandMartins on Youtube: [Pimping and Organizing Shadows of Brimstone](https://youtu.be/bzFkW_knMts) - organizing guide
   - thetabletopengineerplays on Youtube: [Shadows of Brimstone](https://www.youtube.com/playlist?list=PLUktUzu0MmuefwAFQsUCo81O69KR1kNxY) - Actual Plays
