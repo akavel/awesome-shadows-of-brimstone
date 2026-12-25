@@ -184,6 +184,7 @@ To be included, the lists should generally not include videos unrelated to SoB.
   - marasmusine on Youtube: [Shadows of Brimstone](https://www.youtube.com/playlist?list=PLh-LDMk_2aHT0Jat09y4kkNHg1-VvnLcB) - Actual Plays
   - masacuna on Youtube: [Shadows of Brimstone](https://www.youtube.com/playlist?list=PLIj-9Xlr9TJs) - Actual Plays
   - MeetMeAtTheTable on Youtube: [Forbidden Fortress](https://www.youtube.com/playlist?list=PL4aXXln4LackkdNBc_wtOKRjZqtA-Z8R4) - Actual Plays & a learning guide
+  - northsunTabletopGames on Youtube: [Shadows of Brimstone](https://www.youtube.com/playlist?list=PLNVUPQS91QsY_qcrRKdH3yS42dEyX0bmT) - Hexcrawl Actual Plays
   - PrattskiTheTabletopGamer on Youtube:
     - [Shadows of Brimstone: Organization Difficulty Level 99+](https://youtu.be/Yo8WUZxIFgw) - organizing guide
     - [Shadows of Brimstone - Campaigns](https://www.youtube.com/playlist?list=PLNgtKvK62sXq7Sac1ll3g8xrV00YEXpax) - Actual Plays
