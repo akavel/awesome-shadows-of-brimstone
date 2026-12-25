@@ -198,4 +198,12 @@ To be included, the lists should generally not include videos unrelated to SoB.
   - TheMarylandMartins on Youtube: [Pimping and Organizing Shadows of Brimstone](https://youtu.be/bzFkW_knMts) - organizing guide
   - thetabletopengineerplays on Youtube: [Shadows of Brimstone](https://www.youtube.com/playlist?list=PLUktUzu0MmuefwAFQsUCo81O69KR1kNxY) - Actual Plays
   - tinat174 on Youtube: [Shadows of Brimstone City of Ancients](https://www.youtube.com/playlist?list=PLxWFigAAtUCNVTsUxcfpqpFSofCqiSKTP) - Actual Plays
+  - TnT_Tabletop on Youtube:
+    - [Shadows of Brimstone Season 1](https://www.youtube.com/playlist?list=PLzi5QwQD6OGdaJqCDPcg33jKx3euIdirX)
+    - [Shadows of Brimstone: Season 2](https://www.youtube.com/playlist?list=PLzi5QwQD6OGdfi0Ql-MOnlHrfHJE_8ct3)
+    - [Shadows of Brimstone: Viking Tuesdays](https://www.youtube.com/playlist?list=PLzi5QwQD6OGdFBHYIBg7e4igJUaoGqwhC)
+    - [Shadows of Brimstone: Trederran Strike Team](https://www.youtube.com/playlist?list=PLzi5QwQD6OGflc4NePCMQf2iEmxsBh8FZ)
+    - [Shadows of Brimstone: Season 3 (Sundays)](https://www.youtube.com/playlist?list=PLbzaaMoSZiD8)
+    - [Shadows of Brimstone: Season 3 (Thursday)](https://www.youtube.com/playlist?list=PLcYdgYOZUHMk)
+    - [Shadows of Brimstone: Season 3 (Fridays)](https://www.youtube.com/playlist?list=PLbPM5yjbzAuo)
   - WarhammerDad on Youtube: [Shadows of Brimstone](https://www.youtube.com/playlist?list=PLIsZfrSqOd1URQ3Y557_Gyxk_9gXE7fbL) - Actual Plays
